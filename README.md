@@ -6,8 +6,8 @@
 
 <br/>
 
-<!-- Character Image (Make sure sprout.png is uploaded to your repository!) -->
-<img src="./sprout.png" alt="Sprout Rainbow Time" width="220" />
+<!-- Animated GIF -->
+<img src="https://tse2.mm.bing.net/th/id/OIP.srX0kbGdayK4f39Xrl6wiQHaBS?r=0&pid=Api&h=220&P=0" alt="Animated GIF" width="500" />
 
 ---
 
