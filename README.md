@@ -21,6 +21,9 @@ im almost a graduate student. I still have to sit my exam to get my certificate.
 <!-- Colored Section Header: EXTRA -->
 ![EXTRA :](https://img.shields.io/badge/✨_EXTRA_%3A-E8369B?style=for-the-badge&labelColor=E8A3B0)
 
+<!-- Extra Section Image -->
+<img src="https://tse2.mm.bing.net/th/id/OIP.cb9-3kjKNnJvA9T3id4hUwHaEK?r=0&pid=Api&h=220&P=0" alt="Extra Image" width="400" />
+
 **THANK YOUUU FOR VISITING MY PAGE** means alot to me  
 visit my **ata-page** too!  
 *i might start a tiktok acc soon ill update if i made one*
@@ -42,18 +45,11 @@ visit my **ata-page** too!
 <!-- Colored Footer Banner -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=84B844&height=45&text=🍓%20THANKS%20FOR%20STOPPING%20BY!%20🍓&fontSize=16&fontColor=E2E8D5&fontAlignY=52" width="100%" />
 
+<table>
+<td width="30%" align="center">
+      <img src="https://i.pinimg.com/originals/af/30/18/af3018b2cc975e0d07cb93a29d4d9ae2.png" alt="First Bottom Image" width="95" />
+      <img src="https://tse4.mm.bing.net/th/id/OIP.Cz-Q8_sUv8fUHWdvLxL6FAHaHa?r=0&pid=Api&h=220&P=0" alt="Second Bottom Image" width="95" />
+    </td>
+  </tr>
+</table>
 </div>
-<!--
-**Junehasntsleepatall/Junehasntsleepatall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
